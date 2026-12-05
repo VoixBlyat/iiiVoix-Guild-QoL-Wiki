@@ -7,7 +7,7 @@ Welcome 👋 Find short guides for using the raid features on our Discord server
 ## What do you need?
 
 - [Bot features](./bot-features.md)
-- [Find a raid](./raids/find-a-raid.md) · [Join or leave](./raids/join-a-raid.md)
+- [Find a raid](./raids/find-a-raid.md) · [Join or leave](./raids/join-a-raid.md) · [Whitelist and applications](./raids/whitelist-and-applications.md)
 - [Create a raid](./raids/create-a-raid.md) · [Dates and times](./raids/date-and-time.md)
 - [Change your character emote](./raids/change-character-emote.md) · [Raid post guide](./raids/raid-post.md)
 - [FAQ](./faq.md)

@@ -9,6 +9,7 @@
 - **Date or Now:** Enter `Now` to start now, or a date such as `25.12.2026`.
 - **Start time:** e.g. `20:30`; required with a date. A range like `20:30-21:00` is allowed.
 - **Player slots:** Total group size (1–100), including you.
+- **Difficulty:** optional; `Not specified`, `Stage 1`, `Stage 2`, or `Stage 3`.
 - **Optional message:** Short note for the group (up to 150 characters).
 
 ## Examples

@@ -4,10 +4,12 @@
 
 The post shows the title, date, slots, participants, and an optional organizer note. `3 / 6` means three slots filled and three open.
 
-- **Join raid:** Sign up and choose an emote.
+- **Apply / Join:** Whitelisted players join directly; everyone else submits an application and chooses an emote.
 - **Change character:** Change your emote without leaving.
 - **Leave raid:** Sign out.
-- **Options:** Private feedback menu; organizers also get controls for their own raid.
+- **Options:** Private Save/Unsave, Confirmed/Maybe, and feedback controls; organizers also get controls for their own raid.
+
+Raid leaders also see **Applications** to accept or decline applications and **My whitelist** to manage their personal whitelist.
 
 Your sign-up appears in the participant list and is visible to server members in the channel.
 

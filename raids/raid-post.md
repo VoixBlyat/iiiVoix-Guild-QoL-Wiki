@@ -4,10 +4,12 @@
 
 Im Post findest du Titel, Termin, Plätze, Teilnehmer und eine optionale Nachricht des Organizers. Bei `3 / 6` sind drei Plätze belegt und drei frei.
 
-- **Join raid:** anmelden und Emote wählen.
+- **Apply / Join:** Whitelisted Spieler treten direkt bei; alle anderen senden eine Bewerbung und wählen ihr Emote.
 - **Change character:** Emote ändern, ohne dich abzumelden.
 - **Leave raid:** abmelden.
-- **Options:** privates Menü für Feedback; als Ersteller auch für die Verwaltung deines Raids.
+- **Options:** privates Menü für Save/Unsave, Confirmed/Maybe und Feedback; als Ersteller auch für die Verwaltung deines Raids.
+
+Als Raid-Leader erscheinen zusätzlich **Applications** zum Annehmen oder Ablehnen von Bewerbungen und **My whitelist** zum Verwalten deiner persönlichen Whitelist.
 
 Deine Anmeldung erscheint in der Teilnehmerliste und ist im Kanal für Servermitglieder sichtbar.
 

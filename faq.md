@@ -8,6 +8,15 @@ Mit `/raid list` bekommst du privat eine Übersicht. Wähle dort den Kanal aus, 
 ## Wie melde ich mich an oder ab?
 Im Raid-Post **Join raid** wählen und ein Charakter-Emote auswählen. Zum Abmelden **Leave raid** drücken. [Anleitung](./raids/anmelden.md)
 
+## Warum steht bei mir Apply statt direktem Join?
+Spieler auf der persönlichen Whitelist des Raid-Leaders treten direkt bei. Alle anderen senden eine Bewerbung. Der Leader kann sie über **Applications** annehmen oder ablehnen. [Anleitung](./raids/whitelist-und-bewerbungen.md)
+
+## Wie funktioniert die Whitelist?
+Die Whitelist gehört immer zu einem bestimmten Raid-Leader und einer Guild. Sie gilt nicht automatisch für andere Leader. Der Leader verwaltet sie über **My whitelist**. Zum Hinzufügen wird die Discord User ID benötigt.
+
+## Wo finde ich eine Discord User ID?
+Discord **User Settings → Advanced → Developer Mode** aktivieren. Danach das Benutzerprofil rechtsklicken (Desktop) oder lange gedrückt halten (Mobil) und **Copy User ID** auswählen.
+
 ## Was bedeutet `3 / 6`?
 Drei von sechs Plätzen sind belegt; drei sind noch frei.
 

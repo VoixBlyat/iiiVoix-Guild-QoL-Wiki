@@ -8,6 +8,15 @@ Use `/raid list` for a private list. Click a channel to open its raid post. [Gui
 ## How do I join or leave?
 In the raid post, click **Join raid** and choose an emote. Click **Leave raid** to sign out. [Guide](./raids/join-a-raid.md)
 
+## Why do I see Apply instead of a direct join?
+Players on the raid leader's personal whitelist join directly. Everyone else submits an application. The leader can accept or decline it through **Applications**. [Guide](./raids/whitelist-and-applications.md)
+
+## How does the whitelist work?
+The whitelist belongs to one raid leader in one Guild. It is not shared with other leaders. The leader manages it through **My whitelist**. Adding a user requires their Discord User ID.
+
+## Where do I find a Discord User ID?
+Open Discord **User Settings → Advanced → Developer Mode**. Then right-click the profile on desktop, or long-press it on mobile, and choose **Copy User ID**.
+
 ## What does `3 / 6` mean?
 Three of six slots are filled; three are open.
 

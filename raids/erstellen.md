@@ -9,6 +9,7 @@
 - **Date or Now:** `Now` für sofort oder ein Datum wie `25.12.2026`.
 - **Start time:** z. B. `20:30`; bei einem Datum erforderlich. Ein Zeitfenster wie `20:30-21:00` ist möglich.
 - **Player slots:** Gruppengröße insgesamt (1–100), inklusive dir.
+- **Difficulty:** optional; `Not specified`, `Stage 1`, `Stage 2` oder `Stage 3`.
 - **Optional message:** kurze Gruppennotiz (max. 150 Zeichen).
 
 ## Beispiele
