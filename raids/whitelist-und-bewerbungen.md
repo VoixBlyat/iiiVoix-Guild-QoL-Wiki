@@ -1,8 +1,10 @@
-# Whitelist und Bewerbungen
+# 📋 Whitelist und Bewerbungen
 
 [🇩🇪 Deutsch] · [🇬🇧 English](../en/raids/whitelist-and-applications.md)
 
 ## Für Spieler
+
+> **Merke:** Whitelist = direkter Beitritt. Keine Whitelist = Bewerbung. Eine offene Bewerbung belegt noch keinen Platz.
 
 Drücke im Raid-Post **Apply / Join** und wähle dein Charakter-Emote.
 

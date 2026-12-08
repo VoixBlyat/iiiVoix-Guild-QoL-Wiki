@@ -1,8 +1,10 @@
-# Whitelist and applications
+# 📋 Whitelist and applications
 
 [🇩🇪 Deutsch](../../raids/whitelist-und-bewerbungen.md) · [🇬🇧 English]
 
 ## For players
+
+> **Remember:** Whitelist = direct join. No whitelist = application. A pending application does not occupy a slot.
 
 Click **Apply / Join** on the raid post and choose your character emote.
 

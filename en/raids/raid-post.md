@@ -1,4 +1,4 @@
-# Understand the raid post
+# ⚔️ Understand the raid post
 
 [🇩🇪 Deutsch](../../raids/raid-post.md) · 🇬🇧 English
 
@@ -10,6 +10,8 @@ The post shows the title, date, slots, participants, and an optional organizer n
 - **Options:** Private Save/Unsave, Confirmed/Maybe, and feedback controls; organizers also get controls for their own raid.
 
 Raid leaders also see **Applications** to accept or decline applications and **My whitelist** to manage their personal whitelist.
+
+> 🔔 **Remember:** Use **Options → Remember** to DM all regular participants. The leader and reserved slots are skipped; the button has a 10-minute cooldown.
 
 Your sign-up appears in the participant list and is visible to server members in the channel.
 
