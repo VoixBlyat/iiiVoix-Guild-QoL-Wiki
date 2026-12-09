@@ -16,6 +16,9 @@ Raid leaders also see **Applications** to accept or decline applications and **M
 Your sign-up appears in the participant list and is visible to server members in the channel.
 
 ## Report a bug
-Choose **Options → Send feedback** and describe the issue. You can attach a screenshot, but it is optional. I receive the report privately by DM.
+Choose **Options → Private feedback** and describe the issue. You can attach a screenshot, but it is optional. I receive the report privately by DM.
 
 After the raid, the organizer can start a 30-minute timer that deletes the post.
+
+
+See [Manage a raid](./manage.md) and [Sign-up status](./status.md).
