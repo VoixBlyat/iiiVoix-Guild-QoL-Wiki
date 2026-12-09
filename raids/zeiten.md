@@ -1,12 +1,15 @@
 # Datum und Uhrzeit
 
-[🇩🇪 Deutsch] · [🇬🇧 English](../en/raids/date-and-time.md)
+[English](../en/raids/date-and-time.md)
 
-Im Formular gibt es **Date or Now** und **Start time**:
+Trage Datum und Uhrzeit gemeinsam in **Date and time** ein.
 
-- **Sofort:** `Now`; Startzeit leer lassen.
-- **Später heute:** `Now` und eine zukünftige Zeit, z. B. `20:30`.
-- **Anderer Tag:** Datum als `TT.MM` oder `TT.MM.JJJJ` plus Uhrzeit, z. B. `25.12.2026` und `20:30`.
-- **Zeitfenster:** `20:30-21:00` bedeutet Start 20:30, geplantes Ende 21:00 – nicht „irgendwann dazwischen“.
+| Eingabe | Bedeutung |
+| --- | --- |
+| `Now` | Sofort |
+| `Now 20:30` | Heute um 20:30 |
+| `25.12 20:30` | Nächster passender 25. Dezember |
+| `25.12.2026 20:30` | Festes Datum |
+| `25.12.2026 20:30-21:00` | Start und geplantes Ende |
 
-Nutze Punkte und das 24-Stunden-Format. Vergangene Termine sowie ein Datum ohne Uhrzeit werden abgelehnt. Ohne Jahr nimmt der Bot das nächste passende Datum.
+Ein Datum benötigt eine Uhrzeit. Vergangene explizite Termine werden abgelehnt. Das Ende muss am selben Tag nach dem Start liegen. Standard-Zeitzone ist Europe/Berlin.
