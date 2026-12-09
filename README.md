@@ -25,3 +25,12 @@ Willkommen 👋 Hier findest du schnelle, verständliche Anleitungen für den Ra
 - [Häufige Fragen](./faq.md)
 
 Wenn etwas nicht klappt, schau zuerst in die [FAQ](./faq.md). Bugs, Fragen und fehlende Anleitungen kannst du mit einem GitHub-Account als [Issue melden](https://github.com/VoixBlyat/iiiVoix-Guild-QoL-Wiki/issues/new) :D
+
+
+## Weitere Anleitungen
+
+- [Raid verwalten](./raids/verwaltung.md)
+- [Anmeldestatus und Feedback](./raids/status.md)
+- [Admin commands](./admin/commands.md)
+- [CoboDex RSS](./admin/rss.md)
+- [Logging](./admin/logging.md)
