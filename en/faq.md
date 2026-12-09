@@ -6,7 +6,7 @@
 Use `/raid list` for a private list. Click a channel to open its raid post. [Guide](./raids/find-a-raid.md)
 
 ## How do I join or leave?
-In the raid post, click **Join raid** and choose an emote. Click **Leave raid** to sign out. [Guide](./raids/join-a-raid.md)
+In the raid post, click **Apply / Join** and choose an emote. Click **Leave raid** to sign out. [Guide](./raids/join-a-raid.md)
 
 ## Why do I see Apply instead of a direct join?
 Players on the raid leader's personal whitelist join directly. Everyone else submits an application. The leader can accept or decline it through **Applications**. [Guide](./raids/whitelist-and-applications.md)
@@ -30,4 +30,7 @@ Yes. Use **Change character**; you stay signed up. [Guide](./raids/change-charac
 The organizer can start a 30-minute deletion timer after the raid.
 
 ## How do I report a bug?
-In the raid post, choose **Options → Send feedback** and describe the issue. A screenshot is optional. I receive your report privately by DM.
+In the raid post, choose **Options → Private feedback** and describe the issue. A screenshot is optional. I receive your report privately by DM.
+
+
+The deletion timer also starts automatically about 30 hours after the scheduled start. See [Manage a raid](./raids/manage.md).
