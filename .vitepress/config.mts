@@ -64,6 +64,31 @@ export default defineConfig({
               {
                 "text": "Raid-Post verstehen",
                 "link": "/raids/raid-post"
+              },
+              {
+                "text": "Raid verwalten",
+                "link": "/raids/verwaltung"
+              },
+              {
+                "text": "Anmeldestatus und Feedback",
+                "link": "/raids/status"
+              }
+            ]
+          },
+          {
+            "text": "Administration",
+            "items": [
+              {
+                "text": "Admin-Commands",
+                "link": "/admin/commands"
+              },
+              {
+                "text": "CoboDex RSS",
+                "link": "/admin/rss"
+              },
+              {
+                "text": "Logging",
+                "link": "/admin/logging"
               }
             ]
           },
@@ -138,6 +163,31 @@ export default defineConfig({
               {
                 "text": "Raid post guide",
                 "link": "/en/raids/raid-post"
+              },
+              {
+                "text": "Manage a raid",
+                "link": "/en/raids/manage"
+              },
+              {
+                "text": "Sign-up status and feedback",
+                "link": "/en/raids/status"
+              }
+            ]
+          },
+          {
+            "text": "Administration",
+            "items": [
+              {
+                "text": "Admin commands",
+                "link": "/en/admin/commands"
+              },
+              {
+                "text": "CoboDex RSS",
+                "link": "/en/admin/rss"
+              },
+              {
+                "text": "Logging",
+                "link": "/en/admin/logging"
               }
             ]
           },
