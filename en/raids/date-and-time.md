@@ -1,12 +1,15 @@
 # Dates and times
 
-[🇩🇪 Deutsch](../../raids/zeiten.md) · 🇬🇧 English
+[Deutsch](../../raids/zeiten.md)
 
-The form has **Date or Now** and **Start time**:
+Enter the date and time together in **Date and time**.
 
-- **Start now:** Enter `Now`; leave the time blank.
-- **Later today:** Enter `Now` and a future time, e.g. `20:30`.
-- **Another day:** Enter a date as `DD.MM` or `DD.MM.YYYY` plus a time, e.g. `25.12.2026` and `20:30`.
-- **Time range:** `20:30-21:00` means start at 20:30, planned end at 21:00—not “sometime between”.
+| Input | Meaning |
+| --- | --- |
+| `Now` | Immediately |
+| `Now 20:30` | Today at 20:30 |
+| `25.12 20:30` | Next matching December 25 |
+| `25.12.2026 20:30` | Specific date |
+| `25.12.2026 20:30-21:00` | Start and planned end |
 
-Use dots and 24-hour time. Past dates/times and a date without a time are rejected. If you leave out the year, the bot chooses the next matching date.
+A date requires a time. Explicit past dates are rejected. The end must be later on the same day. Default time zone: Europe/Berlin.

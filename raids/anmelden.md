@@ -3,7 +3,7 @@
 [🇩🇪 Deutsch] · [🇬🇧 English](../en/raids/join-a-raid.md)
 
 ## Mitmachen oder bewerben
-1. Im Raid-Post **Join raid** drücken.
+1. Im Raid-Post **Apply / Join** drücken.
 2. Charakter-Emote auswählen.
 3. Whitelisted Spieler werden direkt angemeldet. Alle anderen senden eine Bewerbung.
 4. Der Bot bestätigt die Aktion privat. Eine Bewerbung belegt noch keinen Platz; erst nach Annahme durch den Raid-Leader wirst du Teilnehmer.

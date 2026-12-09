@@ -25,3 +25,12 @@ Welcome 👋 Find quick, practical guides for the Raid Manager.
 - [FAQ](./faq.md)
 
 If something does not work, check the [FAQ](./faq.md). With a GitHub account, you can report bugs, ask questions, or request guides in an [issue](https://github.com/VoixBlyat/iiiVoix-Guild-QoL-Wiki/issues/new) :D
+
+
+## More guides
+
+- [Manage raids](./raids/manage.md)
+- [Sign-up status and feedback](./raids/status.md)
+- [Admin commands](./admin/commands.md)
+- [CoboDex RSS](./admin/rss.md)
+- [Logging](./admin/logging.md)

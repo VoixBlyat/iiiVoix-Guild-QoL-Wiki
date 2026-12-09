@@ -16,6 +16,9 @@ Als Raid-Leader erscheinen zusätzlich **Applications** zum Annehmen oder Ablehn
 Deine Anmeldung erscheint in der Teilnehmerliste und ist im Kanal für Servermitglieder sichtbar.
 
 ## Fehler melden
-**Options → Send feedback** wählen und das Problem beschreiben. Ein Screenshot kann optional hinzugefügt werden. Ich bekomme den Report privat per DM.
+**Options → Private feedback** wählen und das Problem beschreiben. Ein Screenshot kann optional hinzugefügt werden. Ich bekomme den Report privat per DM.
 
 Der Organizer kann nach dem Raid einen 30-Minuten-Timer starten; danach wird der Post gelöscht.
+
+
+Siehe [Raid verwalten](./verwaltung.md) und [Anmeldestatus](./status.md).

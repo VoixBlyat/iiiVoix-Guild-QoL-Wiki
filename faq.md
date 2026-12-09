@@ -6,7 +6,7 @@
 Mit `/raid list` bekommst du privat eine Übersicht. Wähle dort den Kanal aus, um den Raid-Post zu öffnen. [Anleitung](./raids/finden.md)
 
 ## Wie melde ich mich an oder ab?
-Im Raid-Post **Join raid** wählen und ein Charakter-Emote auswählen. Zum Abmelden **Leave raid** drücken. [Anleitung](./raids/anmelden.md)
+Im Raid-Post **Apply / Join** wählen und ein Charakter-Emote auswählen. Zum Abmelden **Leave raid** drücken. [Anleitung](./raids/anmelden.md)
 
 ## Warum steht bei mir Apply statt direktem Join?
 Spieler auf der persönlichen Whitelist des Raid-Leaders treten direkt bei. Alle anderen senden eine Bewerbung. Der Leader kann sie über **Applications** annehmen oder ablehnen. [Anleitung](./raids/whitelist-und-bewerbungen.md)
@@ -30,4 +30,7 @@ Ja, über **Change character**. Du bleibst angemeldet. [Anleitung](./raids/emote
 Der Organizer kann nach dem Raid einen 30-Minuten-Lösch-Timer starten.
 
 ## Wie melde ich einen Fehler?
-Im Raid-Post **Options → Send feedback** wählen und kurz beschreiben, was passiert ist. Ein Screenshot ist optional; ich bekomme den Report privat per DM.
+Im Raid-Post **Options → Private feedback** wählen und kurz beschreiben, was passiert ist. Ein Screenshot ist optional; ich bekomme den Report privat per DM.
+
+
+Der Löschtimer startet auch automatisch etwa 30 Stunden nach dem geplanten Start. Siehe [Raid verwalten](./raids/verwaltung.md).
