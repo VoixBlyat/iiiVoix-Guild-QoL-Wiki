@@ -1,21 +1,14 @@
 # Einen Raid erstellen
 
-[🇩🇪 Deutsch] · [🇬🇧 English](../en/raids/create-a-raid.md)
+[English](../en/raids/create-a-raid.md)
 
-1. Im gewünschten Textkanal `/raid create` starten und den Befehl des Bots auswählen.
-2. Formular ausfüllen und absenden. Der Bot postet den Raid, pingt die Raid-Rolle und trägt dich auf Slot 1 ein.
+1. Im gewünschten Kanal `/raid create` ausführen.
+2. **Raid title** aus der Liste auswählen.
+3. **Difficulty** wählen: Not specified oder Stage 1–3.
+4. **Date and time** ausfüllen, z. B. `Now` oder `25.12.2026 20:30`.
+5. **Player slots** eingeben (1–100, inklusive Leader).
+6. Optional eine Nachricht mit maximal 150 Zeichen eintragen und absenden.
 
-- **Raid title:** Inhalt auswählen, z. B. Rosso/Berth CM.
-- **Date or Now:** `Now` für sofort oder ein Datum wie `25.12.2026`.
-- **Start time:** z. B. `20:30`; bei einem Datum erforderlich. Ein Zeitfenster wie `20:30-21:00` ist möglich.
-- **Player slots:** Gruppengröße insgesamt (1–100), inklusive dir.
-- **Difficulty:** optional; `Not specified`, `Stage 1`, `Stage 2` oder `Stage 3`.
-- **Optional message:** kurze Gruppennotiz (max. 150 Zeichen).
+Du belegst automatisch Slot 1. Eine Rolle wird nur gepingt, wenn sie konfiguriert wurde. Für Rosso/Berthe CM mit acht Spielern gib 8 ein.
 
-## Beispiele
-
-**Sofort, Doom Aporia für 6:** `Now`, Uhrzeit leer lassen, `6` Plätze. Du bist dabei, fünf Plätze sind frei.
-
-**Rosso/Berthe CM für 8:** Datum `25.12.2026`, Zeit `20:30`, `8` Plätze. Du bist Slot 1; sieben weitere können mit.
-
-Deinen Post kannst du später über **Options** verwalten. Mehr zu Zeiten: [Datum und Uhrzeit](./zeiten.md).
+Siehe [Datum und Uhrzeit](./zeiten.md) und [Raid verwalten](./verwaltung.md).
