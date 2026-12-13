@@ -32,4 +32,3 @@ Bugs und Ideen kannst du mir per Feedback schicken oder mit GitHub als [Issue ei
 - [Anmeldestatus und Feedback](./raids/status.md)
 - [Admin commands](./admin/commands.md)
 - [CoboDex RSS](./admin/rss.md)
-- [Logging](./admin/logging.md)
