@@ -32,4 +32,3 @@ Send me bugs and ideas through feedback, or use GitHub to open an [issue](https:
 - [Sign-up status and feedback](./raids/status.md)
 - [Admin commands](./admin/commands.md)
 - [CoboDex RSS](./admin/rss.md)
-- [Logging](./admin/logging.md)
