@@ -86,10 +86,6 @@ export default defineConfig({
                 "text": "CoboDex RSS",
                 "link": "/admin/rss"
               },
-              {
-                "text": "Logging",
-                "link": "/admin/logging"
-              }
             ]
           },
           {
@@ -185,10 +181,6 @@ export default defineConfig({
                 "text": "CoboDex RSS",
                 "link": "/en/admin/rss"
               },
-              {
-                "text": "Logging",
-                "link": "/en/admin/logging"
-              }
             ]
           },
           {
