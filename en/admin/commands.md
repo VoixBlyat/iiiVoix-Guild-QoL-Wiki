@@ -24,4 +24,4 @@ Use `/raid-ping set` with a normal server role. Managed roles and @everyone are 
 ## Banners
 Choose the matching raid title and upload PNG, JPG, GIF or WebP up to 10 MB. Existing matching posts are updated too. Banners are stored per server.
 
-Other modules: [CoboDex RSS](./rss.md) and [Logging](./logging.md).
+Other available module: [CoboDex RSS](./rss.md).
