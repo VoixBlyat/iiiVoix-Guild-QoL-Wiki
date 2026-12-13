@@ -24,4 +24,4 @@ Wähle mit `/raid-ping set` eine normale Serverrolle. Verwaltete Rollen und @eve
 ## Banner
 Wähle den passenden Raid-Titel und lade PNG, JPG, GIF oder WebP bis 10 MB hoch. Bestehende Posts mit passendem Titel werden ebenfalls aktualisiert. Banner werden pro Server gespeichert.
 
-Weitere Module: [CoboDex RSS](./rss.md) und [Logging](./logging.md).
+Weiteres verfügbares Modul: [CoboDex RSS](./rss.md).
