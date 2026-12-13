@@ -33,4 +33,3 @@ If something does not work, check the [FAQ](./faq.md). With a GitHub account, yo
 - [Sign-up status and feedback](./raids/status.md)
 - [Admin commands](./admin/commands.md)
 - [CoboDex RSS](./admin/rss.md)
-- [Logging](./admin/logging.md)
